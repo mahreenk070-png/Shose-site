@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SOLÈNE — Luxury Footwear</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=DM+Sans:wght@200;300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+</head>
+<body>
+
+<!-- =========== STICKY NAVBAR =========== -->
+<header id="mainNav">
+  <div class="nav-wrap">
+    <a href="index.html" class="nav-logo">SOLÈNE <small>Footwear</small></a>
+    <ul class="nav-menu">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="#craftsmanship">Craftsmanship</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="shop.html#bags">Bags</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="nav-sep"></div>
+      <a href="#"><i class="bi bi-search"></i></a>
+      <a href="#"><i class="bi bi-person"></i></a>
+      <a href="shop.html" style="position:relative"><i class="bi bi-bag"></i><span class="cart-dot">3</span></a>
+      <div class="ham" id="hamBtn" onclick="toggleMob()">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+  <div class="mob-menu" id="mobMenu">
+    <a href="index.html">Home</a>
+    <a href="#craftsmanship">Craftsmanship</a>
+    <a href="#collections">Collections</a>
+    <a href="shop.html">Shop</a>
+    <a href="shop.html#bags">Bags</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#faq">FAQ</a>
+  </div>
+</header>
+
+<!-- =========== ANNOUNCE =========== -->
+<div class="announce">
+  ✦ Free shipping on orders over <b>$150</b> &nbsp;·&nbsp; New Spring Collection live now &nbsp;·&nbsp; Handcrafted in <b>Florence, Italy</b> ✦
+</div>
+
+<!-- =========== HERO =========== -->
+<section class="hero" id="home">
+  <div class="hero-left">
+    <div class="hero-watermark">SOLÈNE</div>
+    <div class="eyebrow">Spring Collection 2025</div>
+    <h1>Luxury<br><em>Comfort</em><br>Flats</h1>
+    <p class="hero-sub">Redefining elegance from the ground up. Every Solène shoe is a love letter to the art of Italian cobbling — where beauty walks hand-in-hand with all-day comfort.</p>
+    <div class="hero-btns">
+      <a href="shop.html" class="btn-fill">Shop Now <i class="bi bi-arrow-right"></i></a>
+      <a href="#craftsmanship" class="btn-line">Our Story</a>
+    </div>
+    <div class="hero-kpis">
+      <div><div class="kpi-val">14K+</div><div class="kpi-lbl">Customers</div></div>
+      <div><div class="kpi-val">220+</div><div class="kpi-lbl">Styles</div></div>
+      <div><div class="kpi-val">4.9★</div><div class="kpi-lbl">Rating</div></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900&q=85&fit=crop&crop=top" alt="Woman in Solène luxury flats"/>
+    <div class="hero-pill">
+      <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=120&q=80&fit=crop" alt="Venezia Flat"/>
+      <div><strong>Venezia Flat</strong><span>New Arrival · $289</span></div>
+    </div>
+    <div class="hero-num">01</div>
+  </div>
+</section>
+
+<!-- =========== PRESS TICKER =========== -->
+<div class="press">
+  <div class="press-track">
+    <span class="p-name" style="font-style:italic">Vogue</span><span class="p-sep">✦</span>
+    <span class="p-name">ELLE</span><span class="p-sep">✦</span>
+    <span class="p-name">Forbes</span><span class="p-sep">✦</span>
+    <span class="p-name">TechCrunch</span><span class="p-sep">✦</span>
+    <span class="p-name" style="font-style:italic">The New York Times</span><span class="p-sep">✦</span>
+    <span class="p-name">Harper's Bazaar</span><span class="p-sep">✦</span>
+    <span class="p-name" style="font-style:italic">InStyle</span><span class="p-sep">✦</span>
+    <!-- duplicate -->
+    <span class="p-name" style="font-style:italic">Vogue</span><span class="p-sep">✦</span>
+    <span class="p-name">ELLE</span><span class="p-sep">✦</span>
+    <span class="p-name">Forbes</span><span class="p-sep">✦</span>
+    <span class="p-name">TechCrunch</span><span class="p-sep">✦</span>
+    <span class="p-name" style="font-style:italic">The New York Times</span><span class="p-sep">✦</span>
+    <span class="p-name">Harper's Bazaar</span><span class="p-sep">✦</span>
+    <span class="p-name" style="font-style:italic">InStyle</span><span class="p-sep">✦</span>
+  </div>
+</div>
+
+<!-- =========== CRAFTSMANSHIP =========== -->
+<section class="craft" id="craftsmanship">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5 rv">
+        <div class="craft-stack">
+          <div class="craft-ribbon">Est. 2010</div>
+          <img src="https://images.unsplash.com/photo-1605812860427-4024433a70fd?w=700&q=85&fit=crop" alt="Craftsman stitching leather" class="craft-main"/>
+          <img src="https://images.unsplash.com/photo-1519415943484-9fa1873496d4?w=400&q=80&fit=crop" alt="Fine leather" class="craft-sub"/>
+        </div>
+      </div>
+      <div class="col-lg-6 offset-lg-1 rv d2">
+        <div class="sec-eye">Our Philosophy</div>
+        <h2 class="sec-ttl">Solène's<br><em>Craftsmanship</em></h2>
+        <p class="sec-p">At Solène, true luxury lives in details you feel, not just see. Every flat is built on a hand-lasted last by artisans who have dedicated their lives to the craft of fine footwear in Florence's historic workshops.</p>
+        <div class="feats">
+          <div class="feat">
+            <div class="feat-ico"><i class="bi bi-gem"></i></div>
+            <div>
+              <div class="feat-ttl">Full-Grain Italian Leather</div>
+              <div class="feat-desc">Sourced from certified Tuscan tanneries — naturally breathable and gaining character with every wear.</div>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="feat-ico"><i class="bi bi-hand-index-thumb"></i></div>
+            <div>
+              <div class="feat-ttl">120 Steps of Handwork</div>
+              <div class="feat-desc">Each pair takes 18 hours of careful artisan labour. Never rushed. Always perfect.</div>
+            </div>
+          </div>
+          <div class="feat">
+            <div class="feat-ico"><i class="bi bi-leaf"></i></div>
+            <div>
+              <div class="feat-ttl">Sustainably Produced</div>
+              <div class="feat-desc">Carbon-neutral shipping, zero-waste packaging, and recycled insole materials since 2022.</div>
+            </div>
+          </div>
+        </div>
+        <a href="shop.html" class="btn-fill mt-4 d-inline-flex">Explore Collection <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========== FEATURED COLLECTIONS =========== -->
+<section class="products" id="collections">
+  <div class="container">
+    <div class="row align-items-end mb-5">
+      <div class="col-lg-6 rv">
+        <div class="sec-eye">Bestsellers</div>
+        <h2 class="sec-ttl">Featured<br><em>Collections</em></h2>
+      </div>
+      <div class="col-lg-4 offset-lg-2 text-lg-end rv d2">
+        <a href="shop.html" class="btn-line" style="display:inline-flex">View All <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </div>
+
+    <!-- Featured wide card — Male Shoes -->
+    <div class="feat-card mb-5 rv">
+      <div class="feat-img">
+        <img src="https://images.unsplash.com/photo-1614252235316-8c857d38b5f4?w=800&q=85&fit=crop" alt="Castello Oxford"/>
+      </div>
+      <div class="feat-body">
+        <div class="sec-eye">Staff Pick · Men's Shoes</div>
+        <h3 class="sec-ttl">Castello<br><em>Oxford</em></h3>
+        <p class="sec-p">The pinnacle of men's dress footwear. Hand-stitched Goodyear welt, burnished cognac calf leather, and cushioned arch support for the longest days.</p>
+        <div class="swatches mt-3">
+          <div class="sw" style="background:#8b5e3c" title="Cognac"></div>
+          <div class="sw" style="background:#2c1810" title="Dark Brown"></div>
+          <div class="sw" style="background:#1a1a1a" title="Black"></div>
+          <div class="sw" style="background:#c4956a" title="Tan"></div>
+        </div>
+        <div class="feat-price"><s>$420</s>$349</div>
+        <div class="d-flex gap-2 flex-wrap">
+          <a href="shop.html" class="btn-fill">Buy Now <i class="bi bi-arrow-right"></i></a>
+          <a href="shop.html#male-shoes" class="btn-line">More Info</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Product grid -->
+    <div class="row g-4">
+      <div class="col-md-4 rv">
+        <div class="p-card">
+          <div class="p-img">
+            <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600&q=85&fit=crop" alt="Venezia Flat"/>
+            <span class="p-tag n">New In</span>
+            <button class="p-wish"><i class="bi bi-heart"></i></button>
+            <div class="p-actions">
+              <a href="shop.html">Buy Now</a>
+              <a href="shop.html#female-shoes">More Info</a>
+            </div>
+          </div>
+          <div class="p-body">
+            <div class="p-cat">Female Shoes</div>
+            <div class="p-name">Venezia Flat</div>
+            <div class="p-desc">Butter-soft nappa leather ballet flat with memory foam lining for all-day wear.</div>
+            <div class="p-price">$289</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 rv d2">
+        <div class="p-card">
+          <div class="p-img">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=85&fit=crop" alt="Milano Tote"/>
+            <button class="p-wish"><i class="bi bi-heart"></i></button>
+            <div class="p-actions">
+              <a href="shop.html">Buy Now</a>
+              <a href="shop.html#bags">More Info</a>
+            </div>
+          </div>
+          <div class="p-body">
+            <div class="p-cat">Male Bags</div>
+            <div class="p-name">Milano Tote</div>
+            <div class="p-desc">Structured leather work tote with brass hardware and a padded laptop sleeve.</div>
+            <div class="p-price">$465</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 rv d3">
+        <div class="p-card">
+          <div class="p-img">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=85&fit=crop" alt="Portofino Clutch"/>
+            <span class="p-tag s">Sale</span>
+            <button class="p-wish"><i class="bi bi-heart"></i></button>
+            <div class="p-actions">
+              <a href="shop.html">Buy Now</a>
+              <a href="shop.html#bags">More Info</a>
+            </div>
+          </div>
+          <div class="p-body">
+            <div class="p-cat">Female Bags</div>
+            <div class="p-name">Portofino Clutch</div>
+            <div class="p-desc">Evening clutch in soft nappa with a detachable gold chain strap.</div>
+            <div class="p-price"><s>$320</s>$249</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========== SPLIT BANNER =========== -->
+<div class="split-banner">
+  <div class="split-half">
+    <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=900&q=80&fit=crop&crop=center" alt="Come Shop With Us"/>
+    <div class="split-overlay"></div>
+    <div class="split-content rv">
+      <h3>Come Shop<br>With Us.</h3>
+      <p>Visit our boutiques across 8 cities worldwide</p>
+      <a href="shop.html" class="btn-banner">Find a Store</a>
+    </div>
+  </div>
+  <div class="split-half">
+    <img src="https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?w=900&q=80&fit=crop&crop=center" alt="Gift of Choice"/>
+    <div class="split-overlay"></div>
+    <div class="split-content rv d2">
+      <h3>The Gift<br>of Choice.</h3>
+      <p>Luxury gift cards — the perfect present</p>
+      <a href="shop.html" class="btn-banner">Shop Gift Cards</a>
+    </div>
+  </div>
+</div>
+
+<!-- =========== TESTIMONIALS =========== -->
+<section class="testis" id="testimonials">
+  <div class="container">
+    <div class="text-center mb-5 rv">
+      <div class="sec-eye" style="justify-content:center;display:flex!important">Happy Customers</div>
+      <h2 class="sec-ttl">What They're<br><em>Saying</em></h2>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4 rv d1">
+        <div class="testi">
+          <div class="t-stars">★★★★★</div>
+          <div class="t-text">"I wore my Venezia Flats for 12 hours at a conference and my feet felt as fresh at 8pm as they did at 8am. Absolutely miraculous."</div>
+          <div class="t-author">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&q=80&fit=crop&crop=face" alt="Sarah M" class="t-avatar"/>
+            <div><div class="t-name">Sarah M.</div><div class="t-loc">New York, USA</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 rv d2">
+        <div class="testi">
+          <div class="t-stars">★★★★★</div>
+          <div class="t-text">"The Castello Oxford is the finest dress shoe I've ever owned. The leather is supple and the construction absolutely flawless. Worth every penny."</div>
+          <div class="t-author">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80&fit=crop&crop=face" alt="James R" class="t-avatar"/>
+            <div><div class="t-name">James R.</div><div class="t-loc">London, UK</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 rv d3">
+        <div class="testi">
+          <div class="t-stars">★★★★★</div>
+          <div class="t-text">"My Milano Tote is my everyday carry — it's spacious, beautifully made, and the leather has aged gorgeously after 8 months of heavy daily use."</div>
+          <div class="t-author">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=80&q=80&fit=crop&crop=face" alt="Priya K" class="t-avatar"/>
+            <div><div class="t-name">Priya K.</div><div class="t-loc">Mumbai, India</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========== FAQ =========== -->
+<section class="faq-sec" id="faq">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 rv">
+        <div class="sec-eye">Support</div>
+        <h2 class="sec-ttl">Frequently<br><em>Asked</em></h2>
+        <p class="sec-p mt-2">Can't find your answer? Our team is available 7 days a week to help.</p>
+        <a href="#" class="btn-fill mt-4 d-inline-flex">Contact Us <i class="bi bi-arrow-right"></i></a>
+      </div>
+      <div class="col-lg-7 offset-lg-1 mt-5 mt-lg-0 rv d2">
+        <div class="accordion" id="faqAcc">
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#f1">What materials are used in Solène shoes?</button></h2>
+            <div id="f1" class="accordion-collapse collapse show" data-bs-parent="#faqAcc">
+              <div class="accordion-body">We exclusively use premium full-grain Italian leather from certified Tuscan tanneries, paired with natural latex and memory foam insoles for exceptional everyday comfort. All materials meet strict ethical and environmental standards.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f2">What is your holiday return policy?</button></h2>
+            <div id="f2" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+              <div class="accordion-body">Holiday purchases made between November 15 and January 5 can be returned or exchanged until February 15 of the following year, provided items are unworn and in original packaging with all tags attached.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f3">Do you offer international shipping?</button></h2>
+            <div id="f3" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+              <div class="accordion-body">Yes — we ship to 22 countries worldwide. Standard delivery takes 7–14 business days. Express shipping (3–5 days) is available for a supplement. All orders over $150 receive complimentary worldwide shipping.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f4">How do I find my correct size?</button></h2>
+            <div id="f4" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+              <div class="accordion-body">We recommend measuring your feet in the evening when they are at their largest. Our detailed size guide includes length and width conversions. Our shoes run true to size with a slightly generous toe box fit.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header"><button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#f5">What warranty do products carry?</button></h2>
+            <div id="f5" class="accordion-collapse collapse" data-bs-parent="#faqAcc">
+              <div class="accordion-body">Every Solène product carries a 24-month craftsmanship warranty covering manufacturing defects. We also offer a lifetime sole re-stitching service — simply contact us with your order number and photos of the issue.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========== NEWSLETTER =========== -->
+<section class="nl-sec">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-6 rv">
+        <div class="nl-ttl">Stay in the Loop</div>
+        <div class="nl-sub">New arrivals, private sales & style inspiration — straight to your inbox</div>
+        <div class="nl-form">
+          <input class="nl-in" type="email" placeholder="Your email address"/>
+          <button class="nl-btn">Subscribe</button>
+        </div>
+      </div>
+      <div class="col-lg-5 offset-lg-1 d-none d-lg-flex align-items-center justify-content-end rv d2">
+        <div style="font-family:'Playfair Display',serif;font-size:3.2rem;font-weight:300;color:rgba(245,237,230,0.07);line-height:1.1;text-align:right">Join 60,000+<br>Style Insiders</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========== FOOTER =========== -->
+<footer>
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-lg-4">
+        <div class="ft-logo">SOLÈNE <small>Footwear</small></div>
+        <p class="ft-about">Crafting luxury comfort footwear in Florence since 2010. Because every step you take deserves to be beautiful.</p>
+        <div class="ft-soc">
+          <a href="#"><i class="bi bi-instagram"></i></a>
+          <a href="#"><i class="bi bi-facebook"></i></a>
+          <a href="#"><i class="bi bi-pinterest"></i></a>
+          <a href="#"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="ft-h">Catalog</div>
+        <ul class="ft-ul">
+          <li><a href="shop.html#male-shoes">Men's Shoes</a></li>
+          <li><a href="shop.html#female-shoes">Women's Shoes</a></li>
+          <li><a href="shop.html#bags">Men's Bags</a></li>
+          <li><a href="shop.html#bags">Women's Bags</a></li>
+          <li><a href="shop.html">New Arrivals</a></li>
+          <li><a href="shop.html">Sale</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="ft-h">Company</div>
+        <ul class="ft-ul">
+          <li><a href="#craftsmanship">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Boutiques</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="ft-h">Help</div>
+        <ul class="ft-ul">
+          <li><a href="#faq">FAQs</a></li>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <div class="ft-h">Contact</div>
+        <ul class="ft-ul">
+          <li><a href="#">hello@solene.com</a></li>
+          <li><a href="#">+1 (800) 765-4321</a></li>
+          <li><a href="#">Mon–Fri 9am–6pm</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <span>© 2025 Solène Footwear. All rights reserved.</span>
+      <div>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookies</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
